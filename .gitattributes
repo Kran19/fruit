@@ -1,0 +1,16 @@
+# Normalize text files to LF (matches Unity YAML/meta/C# defaults cleanly on Windows)
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.otf binary
+*.fbx binary
+*.apk binary
+*.aab binary
+*.zip binary
